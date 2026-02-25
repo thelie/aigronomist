@@ -1,0 +1,40 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiofiles>=25.1.0",
+    "alembic>=1.18.4",
+    "anthropic>=0.83.0",
+    "bcrypt>=5.0.0",
+    "celery>=5.6.2",
+    "fastapi>=0.133.0",
+    "geopandas>=1.1.2",
+    "httpx>=0.28.1",
+    "numpy>=2.4.2",
+    "pandas>=3.0.1",
+    "passlib>=1.7.4",
+    "psycopg2-binary>=2.9.11",
+    "pydantic-settings>=2.13.1",
+    "pydantic[email]>=2.12.5",
+    "pystac-client>=0.9.0",
+    "python-jose>=3.5.0",
+    "python-multipart>=0.0.22",
+    "rasterio>=1.5.0",
+    "redis>=7.2.0",
+    "respx>=0.22.0",
+    "scikit-learn>=1.8.0",
+    "shapely>=2.1.2",
+    "sqlalchemy>=2.0.46",
+    "uvicorn[standard]>=0.41.0",
+    "xgboost>=3.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest>=9.0.2",
+    "pytest-asyncio>=1.3.0",
+]

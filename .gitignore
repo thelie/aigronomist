@@ -1,0 +1,38 @@
+# Environment
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+*.pyc
+
+# SQLite test database
+backend/test.db
+
+# Node / Bun
+node_modules/
+.next/
+out/
+.bun/
+
+# ML artifacts — keep model but ignore large intermediate files
+# (model_baseline.joblib is intentionally committed as it's small ~1MB)
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+celerybeat-schedule

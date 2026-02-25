@@ -1,0 +1,25 @@
+{
+  "feature_names": [
+    "ndvi_mean_last4w",
+    "ndvi_trend_slope",
+    "ndwi_mean",
+    "gdd_cumulative",
+    "rainfall_mm",
+    "eto_mm",
+    "days_since_planting",
+    "soil_ph",
+    "soil_oc",
+    "soil_clay_pct",
+    "crop_type_encoded"
+  ],
+  "crop_type_map": {
+    "wheat": 0,
+    "corn": 1,
+    "maize": 1,
+    "soybean": 2,
+    "soybeans": 2,
+    "rice": 3
+  },
+  "rmse_t_ha": 0.4369946995217367,
+  "confidence_multiplier": 1.645
+}

@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:agro-front-pied.vercel.app)",
+      "Skill(planning:make)",
+      "Bash(cd /Users/thelie/aigronomist/backend && uv run pytest tests/test_farms_fields.py -v 2>&1)",
+      "Bash(uv run:*)",
+      "Bash(~/.bun/bin/bun run:*)",
+      "Bash(cd /Users/thelie/aigronomist/frontend && ~/.bun/bin/bun test __tests__/dashboard.test.tsx 2>&1)",
+      "Bash(git add:*)"
+    ]
+  }
+}
